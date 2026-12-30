@@ -1,45 +1,81 @@
 
 <h1 align="center">Hi 👋, I'm Vaibhav Jariwala</h1>
 
-<h3 align="center">BCA Graduate | Full Stack Web Developer</h3>
+<h3 align="center">Full Stack Web Developer | BCA Graduate</h3>
 
 <p align="center">
-  Passionate about building modern web applications
-  and learning new technologies.
+  Building modern web applications and exploring new technologies.
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Vaibhav-Jariwala&label=Profile%20Views&color=blueviolet&style=flat" />
 </p>
 
 ---
 
-### 👨‍💻 About Me
+## 👨‍💻 About Me
 
 - 🎓 BCA Graduate
 - 💻 Interested in Full Stack Web Development
-- 🌱 Currently improving my MERN Stack skills
-- 🔭 Working on practical web development projects
-- 🤝 Open to collaboration and learning opportunities
-- 🎯 Goal: Become a professional software developer
+- 🌱 Learning and improving my MERN Stack skills
+- 🔭 Developing practical web applications
+- 🎯 Aspiring Software Developer
+- 🤝 Open to collaboration and opportunities
 
-### 🛠️ Technical Skills
+## 🛠️ Tech Stack
 
-- **Frontend:** HTML, CSS, JavaScript, React.js, Bootstrap, Tailwind CSS
-- **Backend:** Node.js, Express.js
-- **Database:** MongoDB, MySQL
-- **Languages:** JavaScript, Python, PHP
-- **Tools:** Git, GitHub, VS Code
+### Frontend
+HTML | CSS | JavaScript | React.js | Bootstrap | Tailwind CSS
 
-### 🚀 Projects
+### Backend
+Node.js | Express.js | PHP
 
-- Hostel Management System – MERN Stack
-- Resume Builder – Web Development
-- Demand Forecasting System – Python
+### Database
+MongoDB | MySQL
 
-### 📊 GitHub Statistics
+### Programming
+JavaScript | Python
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Vaibhav-Jariwala&show_icons=true&theme=tokyonight)
+### Tools
+Git | GitHub | VS Code | MongoDB Compass
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Vaibhav-Jariwala&layout=compact&theme=tokyonight)
+---
 
-### 📫 Connect With Me
+## 🚀 My Projects
 
-- GitHub: https://github.com/Vaibhav-Jariwala
+### 1. Hostel Management System
+MERN Stack-based application for managing hostel students, complaints, attendance and administration.
+
+### 2. Resume Builder
+Web application for creating and managing professional resumes.
+
+### 3. Demand Forecasting System
+Python-based project involving data analysis and forecasting.
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Vaibhav-Jariwala&show_icons=true&theme=tokyonight" height="160"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Vaibhav-Jariwala&theme=tokyonight" height="160"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vaibhav-Jariwala&layout=compact&theme=tokyonight"/>
+</p>
+
+---
+
+## 📫 Connect With Me
+
+- GitHub: [Vaibhav-Jariwala](https://github.com/Vaibhav-Jariwala)
+
+---
+
+<p align="center">
+  ⭐ Thanks for visiting my profile!
+  <br/>
+  Let's learn, build and grow together.
+</p>
 
